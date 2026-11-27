@@ -21,8 +21,6 @@ O programa solicita o nome do jogador, embaralha a ordem das questões, valida a
 ## ▶️ Como Executar o Projeto
 Certifique-se de ter o **Dart SDK** instalado na máquina. No terminal, dentro da pasta raiz do projeto, execute:
 
-```bash
-dart run
 
 
 ## 🤖 Uso de Inteligência Artificial
@@ -33,3 +31,6 @@ dart run
   - Me auxiliou na estruturação e clareza das explicações técnicas para a documentação deste `README.md`.
 - **O que foi adaptado:** O tema, as perguntas/alternativas, as mensagens interativas do terminal e os dados do projeto foram personalizados e ajustados conforme o escopo escolhido.
 - **Como foi verificado:** O projeto foi executado diversas vezes via `dart run` testando cenários de acerto total, erro total, letras minúsculas (`a`, `b`, `c`, `d`), teclas `Enter` vazias e caracteres inválidos.
+
+```bash
+dart run
