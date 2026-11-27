@@ -23,3 +23,13 @@ Certifique-se de ter o **Dart SDK** instalado na máquina. No terminal, dentro d
 
 ```bash
 dart run
+
+
+## 🤖 Uso de Inteligência Artificial
+- **Como ajudou:** 
+  - Ela me auxiliou na estruturação modular do projeto entre as pastas `bin/` e `lib/` e na organização das perguntas em `List>`.
+  - Me ajudou a resolver dificuldades com a **sintaxe do Dart** e a compreender melhor o funcionamento prático de **funções**, laços de repetição (`for`/`while`) e validação de entrada no terminal.
+  - Deu suporte no fluxo de versionamento com **Git e GitHub**, orientando na realização dos **commits progressivos** e na resolução de avisos/erros no terminal.
+  - Me auxiliou na estruturação e clareza das explicações técnicas para a documentação deste `README.md`.
+- **O que foi adaptado:** O tema, as perguntas/alternativas, as mensagens interativas do terminal e os dados do projeto foram personalizados e ajustados conforme o escopo escolhido.
+- **Como foi verificado:** O projeto foi executado diversas vezes via `dart run` testando cenários de acerto total, erro total, letras minúsculas (`a`, `b`, `c`, `d`), teclas `Enter` vazias e caracteres inválidos.
